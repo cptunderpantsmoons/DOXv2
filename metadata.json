@@ -1,0 +1,6 @@
+{
+  "name": "Dox Document Intelligence",
+  "description": "An open-source, modular document style transfer and intelligence platform analyzing and aligning visual structure using StyleTokens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
